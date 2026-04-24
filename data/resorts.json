@@ -1,0 +1,88 @@
+{
+  "points": [
+    "Dhaka",
+    "Narayanganj",
+    "Cumilla",
+    "Chattogram",
+    "Cox's Bazar",
+    "Sylhet",
+    "Moulvibazar",
+    "Rajshahi",
+    "Khulna",
+    "Barishal"
+  ],
+  "edges": [
+    {
+      "from": "Dhaka",
+      "to": "Narayanganj",
+      "distance": 16
+    },
+    {
+      "from": "Dhaka",
+      "to": "Cumilla",
+      "distance": 97
+    },
+    {
+      "from": "Cumilla",
+      "to": "Chattogram",
+      "distance": 149
+    },
+    {
+      "from": "Chattogram",
+      "to": "Cox's Bazar",
+      "distance": 150
+    },
+    {
+      "from": "Dhaka",
+      "to": "Sylhet",
+      "distance": 245
+    },
+    {
+      "from": "Sylhet",
+      "to": "Moulvibazar",
+      "distance": 60
+    },
+    {
+      "from": "Moulvibazar",
+      "to": "Cumilla",
+      "distance": 170
+    },
+    {
+      "from": "Dhaka",
+      "to": "Rajshahi",
+      "distance": 245
+    },
+    {
+      "from": "Dhaka",
+      "to": "Khulna",
+      "distance": 266
+    },
+    {
+      "from": "Khulna",
+      "to": "Barishal",
+      "distance": 120
+    },
+    {
+      "from": "Barishal",
+      "to": "Cumilla",
+      "distance": 190
+    }
+  ],
+  "resorts": [
+    {
+      "name": "Resort 1",
+      "location": "Cox's Bazar",
+      "price": 8500.0
+    },
+    {
+      "name": "Resort 2",
+      "location": "Sylhet",
+      "price": 6200.0
+    },
+    {
+      "name": "Resort 3",
+      "location": "Khulna",
+      "price": 4900.0
+    }
+  ]
+}
